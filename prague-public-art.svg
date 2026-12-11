@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">Prague, one artwork at a time</title><desc id="desc">An original illustrated guide to Prague's public art. Rainbow dots follow artwork locations around the Vltava, from Hradčany and Malá Strana to Vinohrady and Žižkov. Separate callouts mark Ruzyně, Nové Butovice and Kobylisy. Schematic, not a navigation map.</desc>
+<defs><pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".8" fill="#d5d3c8"/></pattern></defs>
+<rect width="1200" height="900" fill="#f2f0e7"/><rect width="1200" height="900" fill="url(#grid)"/>
+<g fill="none" stroke="#171717" stroke-width="2"><path d="M35 32H1165V868H35Z"/><path d="M45 42H1155V858H45Z" stroke-width=".5"/></g>
+<text x="70" y="143" font-family="Arial,sans-serif" font-size="112" font-weight="700" letter-spacing="-7" fill="#171717">Prague.</text>
+<text x="76" y="185" font-family="Arial,sans-serif" font-size="18" letter-spacing="3" fill="#171717">ONE ARTWORK AT A TIME</text>
+<g transform="translate(525 80)" stroke="#f34842" stroke-width="8" stroke-linecap="round"><path d="M0-32V32M-28-16L28 16M-28 16L28-16"/></g>
+<g transform="rotate(6 887 113)"><rect x="725" y="76" width="325" height="66" rx="33" fill="#f4d745" stroke="#171717" stroke-width="2"/><text x="887" y="118" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#171717">GO FIND YOUR FAVORITE ↗</text></g>
+<g transform="translate(1110 175)" fill="none" stroke="#171717" stroke-width="2"><path d="M0 25V-15M-7-3L0-17L7-3"/><text x="0" y="-26" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#171717" stroke="none">N</text></g>
+<!-- Soft shapes suggest neighborhoods; these are not administrative boundaries. -->
+<path d="M62 248Q260 205 408 312L389 462Q230 512 75 447Z" fill="#e2e8d5"/>
+<path d="M73 460Q233 417 428 465L441 733Q228 776 65 705Z" fill="#e6dfec"/>
+<path d="M520 383Q708 298 878 433L837 607Q645 626 513 554Z" fill="#f5e3b2"/>
+<path d="M536 566Q709 511 873 614L858 759H514Z" fill="#f2d6c5"/>
+<path d="M868 412Q1031 374 1140 465L1142 658Q997 687 874 580Z" fill="#e5dbe8"/>
+<path d="M869 625Q1019 600 1140 688V758H865Z" fill="#e1e8d1"/>
+
+<path d="M417.3,769.1 L431.4,656.6 L386.4,572.3 L403.2,502.0 L431.4,445.8 L501.6,417.7 L642.2,396.6 L782.7,361.5 L937.3,347.4 L1162.2,319.3" fill="none" stroke="#7ba6c8" stroke-width="39" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M417.3,769.1 L431.4,656.6 L386.4,572.3 L403.2,502.0 L431.4,445.8 L501.6,417.7 L642.2,396.6 L782.7,361.5 L937.3,347.4 L1162.2,319.3" fill="none" stroke="#aecbe0" stroke-width="31" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M379.5 532.4L435.5 550.4" stroke="#fafaf8" stroke-width="12"/><path d="M379.5 532.4L435.5 550.4" stroke="#171717" stroke-width="2"/>
+<path d="M403.4 486.0L459.4 504.0" stroke="#fafaf8" stroke-width="12"/><path d="M403.4 486.0L459.4 504.0" stroke="#171717" stroke-width="2"/>
+<path d="M445.5 429.8L501.5 447.8" stroke="#fafaf8" stroke-width="12"/><path d="M445.5 429.8L501.5 447.8" stroke="#171717" stroke-width="2"/>
+<path d="M403.4 647.6L459.4 665.6" stroke="#fafaf8" stroke-width="12"/><path d="M403.4 647.6L459.4 665.6" stroke="#171717" stroke-width="2"/>
+<text x="105" y="320" font-family="Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="1" fill="#171717">DEJVICE</text>
+<text x="100" y="376" font-family="Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="1" fill="#171717">HRADČANY</text>
+<text x="100" y="565" font-family="Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="1" fill="#171717">MALÁ STRANA</text>
+<text x="604" y="425" font-family="Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="1" fill="#171717">STARÉ MĚSTO</text>
+<text x="559" y="714" font-family="Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="1" fill="#171717">NOVÉ MĚSTO</text>
+<text x="908" y="420" font-family="Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="1" fill="#171717">ŽIŽKOV</text>
+<text x="911" y="736" font-family="Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="1" fill="#171717">VINOHRADY</text>
+<text x="492" y="691" transform="rotate(-87 492 691)" font-family="Arial,sans-serif" font-style="italic" font-size="20" fill="#385f81">Vltava</text>
+<g data-artwork="PA001"><title>St Wenceslas Monument</title><circle cx="652.4" cy="631.6" r="10" fill="#f34842" stroke="#171717" stroke-width="1.7"/><circle cx="652.4" cy="631.6" r="3" fill="#fafaf8"/></g>
+<g data-artwork="PA002"><title>Jan Žižka Monument</title><circle cx="925.1" cy="509.6" r="10" fill="#ff9e31" stroke="#171717" stroke-width="1.7"/><circle cx="925.1" cy="509.6" r="3" fill="#fafaf8"/></g>
+<g data-artwork="PA003"><title>Charles IV Monument</title><circle cx="431.2" cy="541.0" r="10" fill="#e1bf26" stroke="#171717" stroke-width="1.7"/><circle cx="431.2" cy="541.0" r="3" fill="#fafaf8"/></g>
+<g data-artwork="PA004"><title>Kafka’s Head</title><circle cx="524.9" cy="607.5" r="10" fill="#4da36b" stroke="#171717" stroke-width="1.7"/><circle cx="524.9" cy="607.5" r="3" fill="#fafaf8"/></g>
+<g data-artwork="PA005"><title>Memorial to the Victims of Communism</title><circle cx="292.4" cy="612.3" r="10" fill="#497ad1" stroke="#171717" stroke-width="1.7"/><circle cx="292.4" cy="612.3" r="3" fill="#fafaf8"/></g>
+<g data-artwork="PA006"><title>Karel Hynek Mácha Monument</title><circle cx="241.1" cy="608.7" r="10" fill="#a172b6" stroke="#171717" stroke-width="1.7"/><circle cx="241.1" cy="608.7" r="3" fill="#fafaf8"/></g>
+<g data-artwork="PA007"><title>Babies — Žižkov Tower</title><circle cx="953.3" cy="613.8" r="10" fill="#f34842" stroke="#171717" stroke-width="1.7"/><circle cx="953.3" cy="613.8" r="3" fill="#fafaf8"/></g>
+<g data-artwork="PA008"><title>Hercules and Mythological Sculptures — copies</title><circle cx="340.2" cy="486.5" r="10" fill="#ff9e31" stroke="#171717" stroke-width="1.7"/><circle cx="340.2" cy="486.5" r="3" fill="#fafaf8"/></g>
+<g data-artwork="PA009"><title>Jan Hus Monument</title><circle cx="531.6" cy="520.3" r="10" fill="#e1bf26" stroke="#171717" stroke-width="1.7"/><circle cx="531.6" cy="520.3" r="3" fill="#fafaf8"/></g>
+<g data-artwork="PA010"><title>Streams / Piss</title><circle cx="378.9" cy="514.0" r="10" fill="#4da36b" stroke="#171717" stroke-width="1.7"/><circle cx="378.9" cy="514.0" r="3" fill="#fafaf8"/></g>
+<g data-artwork="PA011"><title>House of the Son, House of the Mother</title><circle cx="432.9" cy="503.9" r="10" fill="#497ad1" stroke="#171717" stroke-width="1.7"/><circle cx="432.9" cy="503.9" r="3" fill="#fafaf8"/></g>
+<g data-artwork="PA012"><title>John Lennon Wall</title><circle cx="327.4" cy="542.1" r="10" fill="#a172b6" stroke="#171717" stroke-width="1.7"/><circle cx="327.4" cy="542.1" r="3" fill="#fafaf8"/></g>
+<g data-artwork="PA014"><title>Maria Theresa Monument</title><circle cx="169.3" cy="427.4" r="10" fill="#ff9e31" stroke="#171717" stroke-width="1.7"/><circle cx="169.3" cy="427.4" r="3" fill="#fafaf8"/></g>
+<g data-artwork="PA015"><title>Nikola Tesla Monument</title><circle cx="153.1" cy="268.1" r="10" fill="#e1bf26" stroke="#171717" stroke-width="1.7"/><circle cx="153.1" cy="268.1" r="3" fill="#fafaf8"/></g>
+<g data-artwork="PA016"><title>Bedřich Smetana Monument</title><circle cx="424.0" cy="551.8" r="10" fill="#4da36b" stroke="#171717" stroke-width="1.7"/><circle cx="424.0" cy="551.8" r="3" fill="#fafaf8"/></g>
+<g data-artwork="PA017"><title>Franz Kafka Monument</title><circle cx="526.1" cy="486.4" r="10" fill="#497ad1" stroke="#171717" stroke-width="1.7"/><circle cx="526.1" cy="486.4" r="3" fill="#fafaf8"/></g>
+<g data-artwork="PA018"><title>Tomáš Garrigue Masaryk Monument</title><circle cx="191.6" cy="491.5" r="10" fill="#a172b6" stroke="#171717" stroke-width="1.7"/><circle cx="191.6" cy="491.5" r="3" fill="#fafaf8"/></g>
+<g data-artwork="PA019"><title>Horse — Lucerna</title><circle cx="598.3" cy="611.3" r="10" fill="#f34842" stroke="#171717" stroke-width="1.7"/><circle cx="598.3" cy="611.3" r="3" fill="#fafaf8"/></g>
+<g data-artwork="PA020"><title>Marian Column — reconstruction</title><circle cx="526.3" cy="523.6" r="10" fill="#ff9e31" stroke="#171717" stroke-width="1.7"/><circle cx="526.3" cy="523.6" r="3" fill="#fafaf8"/></g>
+<g data-artwork="PA021"><title>Milada Horáková Memorial</title><circle cx="294.5" cy="487.0" r="10" fill="#e1bf26" stroke="#171717" stroke-width="1.7"/><circle cx="294.5" cy="487.0" r="3" fill="#fafaf8"/></g>
+<g data-artwork="PA023"><title>Metronome / Time Machine</title><circle cx="459.8" cy="414.8" r="10" fill="#497ad1" stroke="#171717" stroke-width="1.7"/><circle cx="459.8" cy="414.8" r="3" fill="#fafaf8"/></g>
+<g data-artwork="PA024"><title>Babies — Kampa</title><circle cx="352.6" cy="570.2" r="10" fill="#a172b6" stroke="#171717" stroke-width="1.7"/><circle cx="352.6" cy="570.2" r="3" fill="#fafaf8"/></g>
+<g data-artwork="PA025"><title>Čapek Brothers Memorial</title><circle cx="746.0" cy="688.4" r="10" fill="#f34842" stroke="#171717" stroke-width="1.7"/><circle cx="746.0" cy="688.4" r="3" fill="#fafaf8"/></g>
+<g data-artwork="PA026"><title>Svatopluk Čech Monument</title><circle cx="873.3" cy="674.3" r="10" fill="#ff9e31" stroke="#171717" stroke-width="1.7"/><circle cx="873.3" cy="674.3" r="3" fill="#fafaf8"/></g>
+<g data-artwork="PA027"><title>Yellow Penguins</title><circle cx="360.8" cy="579.6" r="10" fill="#e1bf26" stroke="#171717" stroke-width="1.7"/><circle cx="360.8" cy="579.6" r="3" fill="#fafaf8"/></g>
+<g data-artwork="PA028"><title>Jaroslav Hašek Monument</title><circle cx="978.5" cy="550.2" r="10" fill="#4da36b" stroke="#171717" stroke-width="1.7"/><circle cx="978.5" cy="550.2" r="3" fill="#fafaf8"/></g>
+<g data-artwork="PA029"><title>Man Hanging Out</title><circle cx="491.3" cy="569.7" r="10" fill="#497ad1" stroke="#171717" stroke-width="1.7"/><circle cx="491.3" cy="569.7" r="3" fill="#fafaf8"/></g>
+<g data-artwork="PA031"><title>František Ladislav Rieger Monument</title><circle cx="769.2" cy="635.2" r="10" fill="#f34842" stroke="#171717" stroke-width="1.7"/><circle cx="769.2" cy="635.2" r="3" fill="#fafaf8"/></g>
+<g data-artwork="PA032"><title>Girl with a Hoop / Joyful Youth</title><circle cx="858.1" cy="637.6" r="10" fill="#ff9e31" stroke="#171717" stroke-width="1.7"/><circle cx="858.1" cy="637.6" r="3" fill="#fafaf8"/></g>
+<g data-artwork="PA033"><title>Bird Obelisk</title><circle cx="821.4" cy="606.7" r="10" fill="#e1bf26" stroke="#171717" stroke-width="1.7"/><circle cx="821.4" cy="606.7" r="3" fill="#fafaf8"/></g>
+<g data-artwork="PA034"><title>150 Years of Sokol Memorial</title><circle cx="831.8" cy="646.2" r="10" fill="#4da36b" stroke="#171717" stroke-width="1.7"/><circle cx="831.8" cy="646.2" r="3" fill="#fafaf8"/></g>
+<g data-artwork="PA035"><title>United Europe Fountain</title><circle cx="930.5" cy="662.8" r="10" fill="#497ad1" stroke="#171717" stroke-width="1.7"/><circle cx="930.5" cy="662.8" r="3" fill="#fafaf8"/></g>
+<g data-artwork="PA036"><title>Fraternisation</title><circle cx="728.6" cy="551.3" r="10" fill="#a172b6" stroke="#171717" stroke-width="1.7"/><circle cx="728.6" cy="551.3" r="3" fill="#fafaf8"/></g>
+<g data-artwork="PA037"><title>Nicholas Winton / For the Child</title><circle cx="740.1" cy="597.8" r="10" fill="#f34842" stroke="#171717" stroke-width="1.7"/><circle cx="740.1" cy="597.8" r="3" fill="#fafaf8"/></g>
+<g data-artwork="PA038"><title>Ribbon — Tribute to Jaroslav Seifert</title><circle cx="988.8" cy="572.6" r="10" fill="#ff9e31" stroke="#171717" stroke-width="1.7"/><circle cx="988.8" cy="572.6" r="3" fill="#fafaf8"/></g>
+<g data-artwork="PA039"><title>Lace Mural — Kostnické Square</title><circle cx="909.9" cy="546.0" r="10" fill="#e1bf26" stroke="#171717" stroke-width="1.7"/><circle cx="909.9" cy="546.0" r="3" fill="#fafaf8"/></g>
+<g data-artwork="PA030"><circle cx="86" cy="813" r="10" fill="#f34842" stroke="#171717" stroke-width="1.7"/><circle cx="86" cy="813" r="3" fill="#fafaf8"/><text x="108" y="820" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#171717">← RUZYNĚ</text></g>
+<g data-artwork="PA022"><circle cx="437" cy="813" r="10" fill="#497ad1" stroke="#171717" stroke-width="1.7"/><circle cx="437" cy="813" r="3" fill="#fafaf8"/><text x="459" y="820" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#171717">↙ NOVÉ BUTOVICE</text></g>
+<g data-artwork="PA013"><circle cx="861" cy="813" r="10" fill="#4da36b" stroke="#171717" stroke-width="1.7"/><circle cx="861" cy="813" r="3" fill="#fafaf8"/><text x="883" y="820" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#171717">KOBYLISY ↑</text></g>
+<path d="M70 779H1130" stroke="#171717" stroke-width="1"/><text x="76" y="852" font-family="Arial,sans-serif" font-size="12" letter-spacing="1.3" fill="#64645f">39 ART DOTS · A SCHEMATIC GUIDE · LAURA’S LENS</text></svg>
